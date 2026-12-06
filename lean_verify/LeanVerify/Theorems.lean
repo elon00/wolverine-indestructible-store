@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms wolverine_indestructible_store_reentrancy_blocked
+#print axioms wolverine_indestructible_store_underpaid_rejected
+#print axioms wolverine_indestructible_store_zero_owner_rejected
+#print axioms wolverine_indestructible_store_mint_preserves_cap
+#print axioms wolverine_indestructible_store_mint_conserves_supply_diff
+end LeanVerify
